@@ -11,6 +11,5 @@
 // This works identically whether accessed as localhost, a LAN IP, or (if
 // ever deployed) a real domain.
 export function getApiBaseUrl() {
-  const host = window.location.hostname
-  return `http://${host}:8000`
+  return "https://moneyverse-9oma.onrender.com";
 }
